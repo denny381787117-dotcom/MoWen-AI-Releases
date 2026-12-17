@@ -1,0 +1,7 @@
+{
+  "version": "1.3.1",
+  "url": "https://mw.jjer.cn/releases/MoWenAI_Setup_1.3.1.exe",
+  "notes": "v1.3.1：值守页改为上店铺 / 中会话 / 下实时研判布局；每个店铺新增独立值守开关，可单独开启或停用店铺值守。",
+  "sha256": "68919a9d034087fce4b43a1e990de2a253ffb4fea8b8ccc67b69cb2ba02f64aa",
+  "size": 143863022
+}
